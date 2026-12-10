@@ -12,6 +12,8 @@ GameObject:
   - component: {fileID: 1254834765780876423}
   - component: {fileID: 5761583929727120708}
   - component: {fileID: 1431168350851467056}
+  - component: {fileID: 8975215842348154772}
+  - component: {fileID: -730211400297734269}
   m_Layer: 0
   m_Name: Obstacle
   m_TagString: Untagged
@@ -174,3 +176,37 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &8975215842348154772
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7301125004936938275}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 357d4c776d23840e2ae0ef9fcc58c017, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObstacleController
+  minScale: 0.7
+  maxScale: 1.5
+  minSpeed: 2
+  maxSpeed: 6
+  destroyX: -12
+--- !u!114 &-730211400297734269
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7301125004936938275}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 357d4c776d23840e2ae0ef9fcc58c017, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObstacleController
+  minScale: 0.7
+  maxScale: 1.5
+  minSpeed: 2
+  maxSpeed: 6
+  destroyX: -12
