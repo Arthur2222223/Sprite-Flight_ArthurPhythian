@@ -1,5 +1,5 @@
 /**************************************************************
-- This script is attached to the player
+- This script is attached ta the player
 - Its purpose is to move the player towards the location of 
 - the mouse click and to destroy the player if it collides
 - with anything in the scene.
@@ -50,6 +50,7 @@ public class PlayerController : MonoBehaviour
     void OnCollisionEnter2D(Collision2D collision)
     {
     Instantiate(explosionEffect, transform.position, transform.rotation);
+    GameManager.gameOver = true;
     Destroy(gameObject);
     }
 }
